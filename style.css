@@ -402,10 +402,6 @@ footer{
         grid-template-columns:1fr;
     }
 
-    .project-gallery{
-        order:-1;
-    }
-
     .video-section iframe{
         height:250px;
     }
